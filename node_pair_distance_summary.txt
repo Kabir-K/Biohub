@@ -1,0 +1,21 @@
+SAME-FRAME GT NODE PAIR DISTANCE STATISTICS
+=======================================================
+
+Graph folder: C:\biotrack\biohub-cell-tracking-pt-graphs
+Samples analyzed: 199
+Frames analyzed:  18933
+Total same-frame unordered pairs: 629623
+
+GLOBAL PAIR COUNTS
+-------------------------------------------------------
+< 5 um: 25 pairs  (0.0040% of all same-frame pairs)
+< 10 um: 1,561 pairs  (0.2479% of all same-frame pairs)
+< 15 um: 9,763 pairs  (1.5506% of all same-frame pairs)
+< 20 um: 26,848 pairs  (4.2641% of all same-frame pairs)
+
+FRAMES CONTAINING AT LEAST ONE SUCH PAIR
+-------------------------------------------------------
+< 5 um: 25 / 18,933 frames  (0.13%)
+< 10 um: 1,323 / 18,933 frames  (6.99%)
+< 15 um: 5,700 / 18,933 frames  (30.11%)
+< 20 um: 9,939 / 18,933 frames  (52.50%)
